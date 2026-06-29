@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-GURJ960210HMNLMN06
+GURJ960210HMNLMN06
